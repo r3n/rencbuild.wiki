@@ -1,4 +1,4 @@
-#Welcome to the rencbuild wiki!
+# Welcome to the REN-C build wiki!
 
 Wishes for the new build process:
 
@@ -7,6 +7,7 @@ Wishes for the new build process:
 * Clear platform distinction
 * Easy to use
 * Simple to extend for new specialized builds like for DB connectivity, CGI or Core vs View
+* out-of-source compilation, compile results do not belong in between sourcefiles
 
 Please put your wishes on the list, add more pages to this Wiki.
 
